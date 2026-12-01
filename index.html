@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#176b50">
+  <meta name="description" content="HOMОEO TIMES — appointments, online consultations and medicine requests.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>HOMOEO TIMES</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand-mark">HT</div>
+  <div><h1>HOMOEO TIMES</h1><p data-i18n="tagline">Good health is the real happiness</p></div>
+  <button id="lang" class="lang" aria-label="Change language">తెలుగు</button>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow" data-i18n="welcome">WELCOME TO</p>
+    <h2>HOMOEO TIMES</h2>
+    <p data-i18n="intro">Your clinic connection, made simple.</p>
+    <p class="doctor">Dr Prashanth Thota, MD (Hom), MSc (Psychology)</p>
+  </section>
+
+  <section class="tiles" aria-label="Services">
+    <button class="tile" data-action="appointment"><span>📅</span><b data-i18n="appointment">Book an appointment</b><small data-i18n="appointmentSub">Request an in-clinic visit</small></button>
+    <button class="tile" data-action="online"><span>📹</span><b data-i18n="online">Online consultation</b><small data-i18n="onlineSub">Request a WhatsApp video consultation</small></button>
+    <button class="tile" data-action="medicine"><span>💊</span><b data-i18n="medicine">Medicine request</b><small data-i18n="medicineSub">Ask about medicine and courier dispatch</small></button>
+    <button class="tile" data-action="prescription"><span>📄</span><b data-i18n="prescription">Digital prescription</b><small data-i18n="prescriptionSub">Request your prescription privately</small></button>
+  </section>
+
+  <section class="info">
+    <h3 data-i18n="clinicInfo">Clinic information</h3>
+    <p><strong data-i18n="addressLabel">Address:</strong> Beside Rythunagaram Sachivalayam, Rythunagaram, Nandyal 518501, Andhra Pradesh</p>
+    <p><strong data-i18n="visitsLabel">Clinic visits:</strong> <span data-i18n="visits">Sunday, 9:00 AM – 2:00 PM</span></p>
+    <p><strong data-i18n="feeLabel">Consultation:</strong> ₹200</p>
+    <p class="small" data-i18n="disclaimer">Appointments and medicine requests are subject to confirmation by the clinic.</p>
+  </section>
+  <section class="contact">
+    <h3 data-i18n="needHelp">Need help?</h3>
+    <p data-i18n="contactText">Contact the clinic on WhatsApp for assistance.</p>
+    <a id="whatsapp" class="primary" href="#" target="_blank" rel="noopener" data-i18n="whatsapp">Message HOMOEO TIMES</a>
+  </section>
+</main>
+<footer>HOMOEO TIMES™ <span>•</span> <span data-i18n="footer">Good health is the real happiness</span></footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="dialog">
+    <button id="close" class="close" aria-label="Close">×</button>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc" class="small"></p>
+    <form id="requestForm">
+      <label><span data-i18n="name">Your name</span><input id="name" required maxlength="80" autocomplete="name"></label>
+      <label><span data-i18n="phone">Mobile number</span><input id="phone" required inputmode="tel" maxlength="15" autocomplete="tel"></label>
+      <label><span data-i18n="message">Brief message (avoid sharing sensitive medical details here)</span><textarea id="message" rows="3" maxlength="500"></textarea></label>
+      <button class="primary" type="submit" data-i18n="send">Continue to WhatsApp</button>
+    </form>
+    <p class="tiny" data-i18n="privacy">This demo does not save your information. Your message is sent to WhatsApp only after you choose to continue.</p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
