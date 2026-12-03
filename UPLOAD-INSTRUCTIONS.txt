@@ -1,0 +1,17 @@
+HOMOEO TIMES official logo update
+
+Upload/replace these files in the ROOT of the homoeo-times GitHub repository:
+- index.html
+- styles.css
+- manifest.json
+- sw.js
+
+Also upload these new image files:
+- logo.jpg
+- logo-mark.png
+- logo-192.png
+- logo-512.png
+
+Do NOT replace app.js. The current GitHub app.js already contains the clinic WhatsApp number in international format: 919030052774.
+
+After committing, wait for GitHub Pages to deploy, then refresh the website. If the old logo remains, close/reopen the browser or clear the website cache.
